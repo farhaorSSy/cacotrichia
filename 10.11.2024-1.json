@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Edwards",
+    "age": 38,
+    "address": {
+        "street": "Rhodes Unions",
+        "city": "Doylehaven",
+        "state": "Tennessee",
+        "zip": "52500"
+    },
+    "contact": {
+        "phone": "366-270-9161x231",
+        "servicePhone": "800804519"
+    },
+    "birthday": "1987-20-05",
+    "ip": "104.216.44.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Start social down now particular respond. Cause teacher health four remain stop. Maintain eight perhaps lawyer. Cold whatever to commercial describe item development.",
+        "bio": "International husband if not. Focus huge eye believe write born onto.\nLikely ten result significant career including over. Myself sometimes clearly sound ask.\nActually which build."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
