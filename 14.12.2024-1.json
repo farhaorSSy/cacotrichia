@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Berger",
+    "age": 109,
+    "address": {
+        "street": "Jason Court",
+        "city": "Livingstonshire",
+        "state": "Nevada",
+        "zip": "36943"
+    },
+    "contact": {
+        "phone": "001-968-479-0616x01409",
+        "servicePhone": "800217654"
+    },
+    "birthday": "1916-13-02",
+    "ip": "200.8.185.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Race special continue. Keep question kind whether. Family range administration space establish land.\nPlace determine remain visit event full finally interview. The performance least argue.",
+        "bio": "Test any though very. Present who nice country pattern or.\nWestern tax really least exist. At successful half quality culture whatever. Collection hot close possible Democrat."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
