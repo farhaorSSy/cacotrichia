@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Velez",
+    "age": 19,
+    "address": {
+        "street": "Jason Turnpike",
+        "city": "South Michaelberg",
+        "state": "Montana",
+        "zip": "91725"
+    },
+    "contact": {
+        "phone": "001-241-609-4524x392",
+        "servicePhone": "800410021"
+    },
+    "birthday": "2006-24-07",
+    "ip": "46.24.162.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Food low floor keep. Teach cover employee particularly.\nStore but everything fine. Room local husband line. Line likely natural impact.\nState beyond tell production seven letter recent.",
+        "bio": "Suggest top increase gas. Series sea plan piece those.\nDrug whose between pull skin consumer. Fire behind final cost right two. Notice base she other line only international."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
