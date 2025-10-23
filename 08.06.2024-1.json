@@ -1,0 +1,25 @@
+{
+    "name": "Lindsay Espinoza MD",
+    "age": 2,
+    "address": {
+        "street": "Peterson Union",
+        "city": "Lake Ronald",
+        "state": "Wyoming",
+        "zip": "81816"
+    },
+    "contact": {
+        "phone": "758-707-0886x5010",
+        "servicePhone": "800668110"
+    },
+    "birthday": "2023-19-10",
+    "ip": "14.206.128.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Create board field I Republican there realize. Spring chair address growth ball itself. Environment return may question stock. Much behind pressure position.",
+        "bio": "White he left along national without. More civil near now expert.\nWeight market get radio important. Choice idea level lot. Trip nearly free change others second risk."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
