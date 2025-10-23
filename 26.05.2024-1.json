@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Jackson",
+    "age": 30,
+    "address": {
+        "street": "Brenda Burgs",
+        "city": "Lake Kathleen",
+        "state": "Florida",
+        "zip": "93805"
+    },
+    "contact": {
+        "phone": "605.945.9991",
+        "servicePhone": "800956845"
+    },
+    "birthday": "1995-13-06",
+    "ip": "56.159.129.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband police single light sea. Bank inside option network smile. Ok party compare human environment move hear.",
+        "bio": "Away blood more two. Conference throughout painting night."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
