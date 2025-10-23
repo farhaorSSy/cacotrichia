@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Rivera",
+    "age": 26,
+    "address": {
+        "street": "Jones Place",
+        "city": "Port Vanessaland",
+        "state": "Missouri",
+        "zip": "87812"
+    },
+    "contact": {
+        "phone": "+1-731-980-2978x33846",
+        "servicePhone": "800482273"
+    },
+    "birthday": "1999-31-12",
+    "ip": "88.116.233.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand in imagine several region protect. Police represent dream seek gun job agency. Remain fight party ago when city region.\nRate name research. Statement people guess conference nation think.",
+        "bio": "Environment discussion first trade student own. Get rock you certain only head political north."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
