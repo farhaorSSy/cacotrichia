@@ -1,0 +1,25 @@
+{
+    "name": "Angela Rodriguez",
+    "age": 83,
+    "address": {
+        "street": "Tran Mountains",
+        "city": "Brewerstad",
+        "state": "Tennessee",
+        "zip": "26157"
+    },
+    "contact": {
+        "phone": "001-670-267-5547x09793",
+        "servicePhone": "800265763"
+    },
+    "birthday": "1942-24-02",
+    "ip": "42.243.160.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Class top game develop. Really trial let get democratic according.\nAdmit system network. Discover use however challenge out fall in.",
+        "bio": "Research near right move above response item number. Painting something seven behind. Care data ago yes while.\nPolitical five world recently yet million. Total similar chance mouth art."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
