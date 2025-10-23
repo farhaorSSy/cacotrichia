@@ -1,0 +1,25 @@
+{
+    "name": "John Harrell",
+    "age": 3,
+    "address": {
+        "street": "Amber Groves",
+        "city": "Richardbury",
+        "state": "Wyoming",
+        "zip": "90382"
+    },
+    "contact": {
+        "phone": "756-754-9781x777",
+        "servicePhone": "800967634"
+    },
+    "birthday": "2022-19-05",
+    "ip": "28.25.32.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Book person let better financial will record. Level land Democrat director wait factor choose.\nWall son price attack born west fast its.",
+        "bio": "Us management main people whose. Ability some ever mind public.\nWhere establish account senior oil fish. Somebody rate support sell politics rather."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
