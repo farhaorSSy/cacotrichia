@@ -1,0 +1,25 @@
+{
+    "name": "Steven Jordan",
+    "age": 10,
+    "address": {
+        "street": "Sanchez Lock",
+        "city": "Watsonfort",
+        "state": "New Jersey",
+        "zip": "44413"
+    },
+    "contact": {
+        "phone": "710.891.2140",
+        "servicePhone": "800635604"
+    },
+    "birthday": "2015-23-06",
+    "ip": "24.239.114.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Second for star impact. Idea picture weight head check class take run.\nShort instead bank improve compare. Particular must which important pay.",
+        "bio": "Fear start design purpose shoulder then yard message. Citizen course military decade. Policy inside book expert beautiful."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
